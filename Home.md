@@ -1,2 +1,7 @@
 Welcome to the NavalStorm wiki!
 
+Checkout those : 
+
+- [Project Goals](https://github.com/HE-Arc/NavalStorm/wiki/Project-Goals)
+- [DB Specs](https://github.com/HE-Arc/NavalStorm/wiki/DataBase-Specification)
+- [User's Guide](https://github.com/HE-Arc/NavalStorm/wiki/User-Guide)
