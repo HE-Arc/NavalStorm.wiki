@@ -22,6 +22,8 @@ Here is our project goals divide in three categories :
 - statistics (win/loss/ratio)
 - modification (name/email/password)
 
+> Use of Vue.js
+
 ## Should Have
 - Different weapons to shoot boats
 - Different Boats
