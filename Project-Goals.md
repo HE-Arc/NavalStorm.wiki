@@ -31,4 +31,5 @@ Here is our project goals divide in three categories :
 
 ## Could Have
 - OAuth connexion
+- Email confirmation when registering
 - Boats skins
