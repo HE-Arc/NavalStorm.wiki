@@ -31,6 +31,7 @@ Here is our project goals divide in three categories :
 
 ## Could Have
 - OAuth connexion
+- Web sockets
 - Email confirmation when registering
 - Boats skins
 - Music
