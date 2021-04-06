@@ -7,4 +7,4 @@ Checkout those :
 - [User's Guide](https://github.com/HE-Arc/NavalStorm/wiki/User's-Guide)
 - [Routes](https://github.com/HE-Arc/NavalStorm/wiki/Routes)
 - [.env config](https://github.com/HE-Arc/NavalStorm/wiki/.env-config)
-- [Data - format](https://github.com/HE-Arc/NavalStorm/wiki/.env-config)
+- [Data - format](https://github.com/HE-Arc/NavalStorm/wiki/Data-format)
