@@ -1,4 +1,32 @@
- # Ship
+# Board
+le tableau de bord contient toutes les zones (area) du champs de bataille, elles ne sont pas forcement ordonnées sauf lors de l’initialisation, c'est a dire que l'on peut très bien supprimer une zone quelconque du tableau et l'ajouter au début ou à la fin sans que ceci ne pose problème au système d'accès aux informations
+```
+board: [ tableau d'area ],
+```
+
+# Area
+* id === coordonné sur board (de A1 à A10 ... H1 à H10) --> on peut ainsi lier facilement une coordonnée d'un bateau à une zone
+* isTouch === on pourra savoir si la zone est touché ou non
+* isBusy === on sait s'il y a un bateau ou non
+* whoIsThere === id du bateau qui est dans cette zone --> on peut ainsi lier la couleur du bateau pour la zone
+```
+ area = { 
+            id : 'H1',
+            isTouch : false,
+            isBusy : false,
+            whoIsThere : null,
+          }
+```
+
+# Ship
+* id === incrémente pour chaque bateau. id est unique comme le type dans notre cas, mais on pourrait imaginer que l'on pourrait avoir plusieurs submarins
+* isPlaced === est-ce qu'il est placé sur le champs de bataille 
+* isVertical === est-ce qu'il est placé à la verticale
+* type === class submarin ou destroyer, c'est pour avoir un nom plus agréable pour le joueur à afficher
+* length === sa longeur sur le champ de bataille
+* coord === tableau de coordonnées
+* img === chemin du fichier image
+* color === couleur sur le champ de bataille
 ```
       {
         id : 1,
@@ -12,6 +40,7 @@
       }
 ```
  # Ships
+un tableau de ships
 ```
  ships : [
       {
