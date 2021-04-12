@@ -2,7 +2,8 @@ on met le contenu du git dans le dossier /www/app, qui contient alors les dossie
 
 On modifie le fichier /var/www/config/nginx.conf comme suit : 
 
-`# Nginx configuration
+`
+# Nginx configuration
 # -------------------
 # vim: set ft=nginx:
 #
