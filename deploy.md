@@ -2,7 +2,7 @@ on met le contenu du git dans le dossier /www/app, qui contient alors les dossie
 
 On modifie le fichier /var/www/config/nginx.conf comme suit : 
 
-`
+````
 # Nginx configuration
 # -------------------
 # vim: set ft=nginx:
@@ -56,12 +56,14 @@ server {
     location @wsgi {
         rewrite ^/api/(.*) /$1 break;
         uwsgi_pass uwsgi;
-        include uwsgi_params;`
+        include uwsgi_params;
+````
 
 
 On modifie le fichier /var/www/config/uwsgi.ini comme suit :  
 
-`[uwsgi]
+````
+[uwsgi]
 plugin=python3
 
 ; Socket must be writable by nginx.
@@ -83,7 +85,7 @@ logto=/var/www/logs/uwsgi.log
 logfile-chown=poweruser:poweruser
 logfile-chmod=640
 
-`
+````
 
 
 
