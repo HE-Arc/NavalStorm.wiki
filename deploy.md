@@ -1,5 +1,7 @@
 on met le contenu du git dans le dossier /www/app, qui contient alors les dossier frontend_vuejs et navalstorm (qui est le projet django)
 
+On se rend dans le dossier frontend et on exécute npm run build, ce qui crée un dossier dist sour /frontend_vuejs.
+
 On modifie le fichier /var/www/config/nginx.conf comme suit : 
 
 ````
@@ -87,5 +89,10 @@ logfile-chmod=640
 
 ````
 
+Ensuite on restart les deux services :  
+
+sudo sv restart uwsig 
+
+sudo sv restart nginx
 
 
