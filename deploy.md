@@ -99,3 +99,7 @@ sudo sv restart nginx
 pour npm install si erreur: 
 sudo npm install --unsafe-perm -g node-sass
 
+pour la db : 
+$ mysql --host $MYSQL_HOST --user $GROUPNAME --password
+
+faire correspondre avec le .env
