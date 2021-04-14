@@ -96,3 +96,6 @@ sudo sv restart uwsig
 sudo sv restart nginx
 
 
+pour npm install si erreur: 
+sudo npm install --unsafe-perm -g node-sass
+
