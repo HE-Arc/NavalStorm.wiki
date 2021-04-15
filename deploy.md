@@ -91,7 +91,7 @@ logfile-chmod=640
 
 Ensuite on restart les deux services :  
 
-sudo sv restart uwsig 
+sudo sv restart uwsgi 
 
 sudo sv restart nginx
 
