@@ -108,4 +108,4 @@ faire correspondre avec le .env
 
 
 
-Important !  il faut bien installer tout avec le requirements.txt ! ! !
+*Important !  il faut bien installer tout avec le requirements.txt ! ! !*
