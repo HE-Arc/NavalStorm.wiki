@@ -98,7 +98,7 @@ sudo sv restart uwsgi
 
 ### POUR START UWSGI il faut faire  :  ```sudo uwsgi --ini /var/www/config/uwsgi.ini --daemonize /var/www/logs/nStrom.log``` 
 
-=> Sinon on ne start pas en daemon
+=> Sinon on ne start pas en daemon (avec ça c'est null !  ```sudo uwsgi --ini /var/www/config/uwsgi.ini```)
 
 sudo sv restart nginx
 
@@ -110,8 +110,5 @@ pour la db :
 $ mysql --host $MYSQL_HOST --user $GROUPNAME --password
 
 faire correspondre avec le .env
-
-pour run uwsgi il faut :  ```sudo uwsgi --ini /var/www/config/uwsgi.ini```
-
 
 *Important !  il faut bien installer tout avec le requirements.txt ! ! !*
