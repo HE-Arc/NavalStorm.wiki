@@ -105,3 +105,7 @@ pour la db :
 $ mysql --host $MYSQL_HOST --user $GROUPNAME --password
 
 faire correspondre avec le .env
+
+
+
+Important !  il faut bien installer tout avec le requirements.txt ! ! !
