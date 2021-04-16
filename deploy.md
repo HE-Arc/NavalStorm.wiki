@@ -93,7 +93,12 @@ logfile-chmod=640
 
 Ensuite on restart les deux services :  
 
-sudo sv restart uwsgi 
+sudo sv restart uwsgi
+
+
+### POUR START UWSGI il faut faire  :  ```sudo uwsgi --ini /var/www/config/uwsgi.ini --daemonize /var/www/logs/nStrom.log``` 
+
+=> Sinon on ne start pas en daemon
 
 sudo sv restart nginx
 
