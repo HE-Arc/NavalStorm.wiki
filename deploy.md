@@ -106,6 +106,7 @@ $ mysql --host $MYSQL_HOST --user $GROUPNAME --password
 
 faire correspondre avec le .env
 
+pour run uwsgi il faut :  ```sudo uwsgi --ini /var/www/config/uwsgi.ini```
 
 
 *Important !  il faut bien installer tout avec le requirements.txt ! ! !*
